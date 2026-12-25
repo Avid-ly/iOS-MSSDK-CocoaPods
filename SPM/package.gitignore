@@ -1,0 +1,6 @@
+.DS_Store
+.build/
+.swiftpm/
+# The consuming Xcode project owns the dependency lock file.
+/Package.resolved
+/LocalArtifacts/

@@ -1,0 +1,431 @@
+{
+  "Admob": {
+    "networks": {
+      "AppLovinSDK": "13.6.3",
+      "Google-Mobile-Ads-SDK": "13.3.0",
+      "IronSourceSDK": "9.4.1.0",
+      "Ads-Global": "8.1.0.6",
+      "ChartboostSDK": "9.12.0",
+      "InMobiSDK": "11.3.0",
+      "MintegralAdSDK": "8.1.5",
+      "MolocoSDKiOS": "4.6.1",
+      "FBAudienceNetwork": "6.21.1",
+      "Fyber_Marketplace_SDK": "8.4.7",
+      "UnityAds": "4.18.1",
+      "VungleAds": "7.7.4",
+      "BidMachine": "3.7.1",
+      "OMSDK_Appodeal": "1.6.3",
+      "IronSourceAdQualitySDK": "9.5.1",
+      "GoogleUserMessagingPlatform": "3.1.0"
+    },
+    "adapters": {
+      "GoogleMobileAdsMediationAppLovin": {
+        "version": "13.6.3.0",
+        "framework": "AppLovinAdapter",
+        "simulator": "ca73e9d667f9f923c40b3b1334cb9d70414b21e5aef7e56127629d7c7de984a1",
+        "device": "2ead9ef2accb66d9efb47521059a913611402488e2d1f73f0d06c78213c33f36"
+      },
+      "GoogleMobileAdsMediationChartboost": {
+        "version": "9.12.0.1.1",
+        "framework": "ChartboostAdapter",
+        "simulator": "6980578b3d48dbb246d0f26d9ff9d5f0837927b4d0c294d7d2302587b859a3fe",
+        "device": "f3248c9f16044ce010c54af67767ce573e475d08616f8decf4399901c14e4c21"
+      },
+      "GoogleMobileAdsMediationFacebook": {
+        "version": "6.21.1.1",
+        "framework": "MetaAdapter",
+        "simulator": "b326de19919f4cc68b37e526254509ee8ead6e0f970b0e35caecb00d11eba8c2",
+        "device": "0771cd628090aedf49ddb2643915a7881cc8786936157634c4012a2411a19a5d"
+      },
+      "GoogleMobileAdsMediationFyber": {
+        "version": "8.4.7.1.1",
+        "framework": "DTExchangeAdapter",
+        "simulator": "ad80f47cffc280638c93cc4a9450c1351d8e26e33aa29a3a78bb7452352fd171",
+        "device": "a6387fd1b39af3375c166eafd2f1d5eaeff4b3cb763a8e5d5f8c58e19ae55897"
+      },
+      "GoogleMobileAdsMediationInMobi": {
+        "version": "11.3.0.0.1",
+        "framework": "InMobiAdapter",
+        "simulator": "602666071580d0466f3c00ffd03451832f00e707d89972927d607f1f5ef3167b",
+        "device": "013ac7b91ac2cbdaf78bb12c00dea5efd15400b1b1ecddea13077eee30ce5f19"
+      },
+      "GoogleMobileAdsMediationIronSource": {
+        "version": "9.4.1.0.1.1",
+        "framework": "IronSourceAdapter",
+        "simulator": "999414e1cf04b6e0413964407b248b390d4c2e1413f7f97ff89c6221b5731ea1",
+        "device": "4e1ea8369ee7a55baff2e47cfc2b184745f8f424842c45cbfc882c0b02aece40"
+      },
+      "GoogleMobileAdsMediationUnity": {
+        "version": "4.18.1.0",
+        "framework": "UnityAdapter",
+        "simulator": "62828296dc21287da3dd4b7bfea71fbaaae7a20609074c9a89cdda2ae566ed36",
+        "device": "32e52e2c28a2ca2a16d5fb95673a93be3e3fdb3f61ff18ace5fb5b638f368d1e"
+      },
+      "GoogleMobileAdsMediationVungle": {
+        "version": "7.7.4.0",
+        "framework": "LiftoffMonetizeAdapter",
+        "simulator": "88bd79fa29c8997d18e06d6dbcacef32c915aae92a9da007e2b5eea5a2c5ada0",
+        "device": "2e75ad22cf7e6b25763011410db293e970ac5f73d50b07775adba30f3b47dc7b"
+      },
+      "GoogleMobileAdsMediationPangle": {
+        "version": "8.1.0.6.0",
+        "framework": "PangleAdapter",
+        "simulator": "52b942c105defa0dedbb687405b49368ea05123ac0f4b64a7c2d61baad7d0767",
+        "device": "e2fef7e12ae4c7324263448e5494214a354d03192b22803142456cc06c9d4bac"
+      },
+      "GoogleMobileAdsMediationMintegral": {
+        "version": "8.1.5.0",
+        "framework": "MintegralAdapter",
+        "simulator": "f7fa62a82caa2085ddf5ee8f5f3f67b70f0d6654d0a3a3e11e38aa14eb0491f6",
+        "device": "08c00a033137eeb29389e4c361b5cad5d8df248141bec3a475def9941b330286"
+      },
+      "GoogleMobileAdsMediationMoloco": {
+        "version": "4.6.1.1.1",
+        "framework": "MolocoAdapter",
+        "simulator": "5848f7fbea80b01c91cd41206975936e584142421596a92cb18298dfd6a165bc",
+        "device": "cbaafc2f547a6b7b2bfa338dc916292665e11a8d50bf7e5b2f7dbeb150905f58"
+      },
+      "GoogleMobileAdsMediationBidMachine": {
+        "version": "3.7.1.0.1",
+        "framework": "GoogleBidMachineAdapter",
+        "simulator": "f951e418307bd40051c2d679343d772805ebce2394d24467a5711334a4b637c7",
+        "device": "e7d6c199cf2cb97da90c9c237344d3f53442b13cac7b7bc95ee191956380539b"
+      }
+    },
+    "pins": {
+      "adsglobalpackage": "8.1.0-release.6",
+      "applovin-max-swift-package": "13.6.3",
+      "bidmachine-spm": "3.7.1",
+      "dtexchangesdk-ios-spm": "8.4.7",
+      "fbaudiencenetwork": "6.21.1",
+      "googleads-mobile-ios-mediation-applovin": "13.6.300",
+      "googleads-mobile-ios-mediation-bidmachine": "3.7.100",
+      "googleads-mobile-ios-mediation-chartboost": "9.12.1",
+      "googleads-mobile-ios-mediation-dtexchange": "8.4.701",
+      "googleads-mobile-ios-mediation-inmobi": "11.3.0",
+      "googleads-mobile-ios-mediation-ironsource": "9.4.10001",
+      "googleads-mobile-ios-mediation-liftoffmonetize": "7.7.400",
+      "googleads-mobile-ios-mediation-meta": "6.21.101",
+      "googleads-mobile-ios-mediation-mintegral": "8.1.500",
+      "googleads-mobile-ios-mediation-pangle": "8.1.600",
+      "googleads-mobile-ios-mediation-unity": "4.18.100",
+      "ios-mssdk-cocoapods": "5.0.1",
+      "mintegraladsdk-swift-package": "8.1.5",
+      "omsdk-appodeal-ios-package": "1.6.3",
+      "swift-package-manager-google-mobile-ads": "13.3.0",
+      "swift-package-manager-google-user-messaging-platform": "3.1.0",
+      "unity-ad-quality-swift-package": "9.5.1",
+      "unity-mediation-iads-swift-package": "9.4.1",
+      "vungleadssdk-swiftpackagemanager": "7.7.4"
+    },
+    "artifacts": {
+      "MolocoSDK": "224a0a4487b62158c19dc8493f8df406bdb4ff49ef88ab32ccb5c2365fccbdf4",
+      "MolocoAdapter": "a0ddd7d329641f2309831bcf35e30fcc4e4913234fb6ee85626d4240841b1e32"
+    }
+  },
+  "Max": {
+    "networks": {
+      "AppLovinSDK": "13.6.2",
+      "Google-Mobile-Ads-SDK": "13.3.0",
+      "IronSourceSDK": "9.4.1.0",
+      "Ads-Global": "8.0.0.8",
+      "BigoADS": "5.1.2",
+      "ChartboostSDK": "9.12.0",
+      "InMobiSDK": "11.3.0",
+      "MintegralAdSDK": "8.1.3",
+      "MolocoSDKiOS": "4.6.1",
+      "FBAudienceNetwork": "6.21.1",
+      "Fyber_Marketplace_SDK": "8.4.7",
+      "UnityAds": "4.18.1",
+      "VungleAds": "7.7.3",
+      "BidMachine": "3.6.1",
+      "OMSDK_Appodeal": "1.6.0.3",
+      "IronSourceAdQualitySDK": "9.10.0",
+      "GoogleUserMessagingPlatform": "3.1.0"
+    },
+    "adapters": {
+      "AppLovinMediationGoogleAdapter": {
+        "version": "13.3.0.0",
+        "framework": "AppLovinMediationGoogleAdapter",
+        "simulator": "e62deeefea094d84f007d807f52affd768209674e6037f0646a61d67dbc2d47b",
+        "device": "5ef02156ad3483ecff89771fdc6a68da82ade7b12e170dcab238c81888f8aecc"
+      },
+      "AppLovinMediationGoogleAdManagerAdapter": {
+        "version": "13.3.0.0",
+        "framework": "AppLovinMediationGoogleAdManagerAdapter",
+        "simulator": "3eae8cab698830dd0985ade444bc6a32c8806f16b905d0d0ffa6dbcf4bbf6de0",
+        "device": "a3226a71bd8e1b366102429052ea41a04328db144ccd873aaf07dae249b7446a"
+      },
+      "AppLovinMediationIronSourceAdapter": {
+        "version": "9.4.1.0.0",
+        "framework": "AppLovinMediationIronSourceAdapter",
+        "simulator": "4c6761fa59bf5d206216df37d953dfd7cccf8a7abe2cb4d7ce18e051ea48833d",
+        "device": "805c573a52fbc3ab4a7cd2e48d1f8fb99daafa8ee3317a53a4f157cbc6971d23"
+      },
+      "AppLovinMediationFacebookAdapter": {
+        "version": "6.21.1.0",
+        "framework": "AppLovinMediationFacebookAdapter",
+        "simulator": "61a1d164d147708531705857a39e5b3179b926bd536e60748d5361b000dce3d1",
+        "device": "8b553257164e3295d9cf8d5f6b7aab47989da590316bc33f86a7e55f86ff3c61"
+      },
+      "AppLovinMediationChartboostAdapter": {
+        "version": "9.12.0.0",
+        "framework": "AppLovinMediationChartboostAdapter",
+        "simulator": "910333293f60237a56f08ab4a893227f5b3e98f18b0b27e944c56972030addfa",
+        "device": "21fcce5449971f65c0b73c4811029b37a36e1cf90d7c53a05060ebfc3fd3a206"
+      },
+      "AppLovinMediationFyberAdapter": {
+        "version": "8.4.7.0",
+        "framework": "AppLovinMediationFyberAdapter",
+        "simulator": "1672a2472a0ac62c8e455c99b347d8f1b697fbfcc370a5cb3c76ef300a3953df",
+        "device": "f869393cbdf41f292f792016232d2004e5c8b2fc6c81e65f4cab733151303c93"
+      },
+      "AppLovinMediationInMobiAdapter": {
+        "version": "11.3.0.0",
+        "framework": "AppLovinMediationInMobiAdapter",
+        "simulator": "e5a124c3c201a77c82a2221735c066c8f4e91a3e206b87a5f4c1a22d2bcf021b",
+        "device": "3b75b6b7b5911362a5c7db2bbc3aea1719ee747f25066cec0150ab17a3f680f8"
+      },
+      "AppLovinMediationUnityAdsAdapter": {
+        "version": "4.18.1.0",
+        "framework": "AppLovinMediationUnityAdsAdapter",
+        "simulator": "c1807420e29dd4639f4d7d61640b75de79f38c01ceaf6d637f9cad9d3d027510",
+        "device": "251f2b28805e4f20c5e1ad1b2dc2ed4a93e84d00aae06c1c62f4b21ce90ed3da"
+      },
+      "AppLovinMediationVungleAdapter": {
+        "version": "7.7.3.0",
+        "framework": "AppLovinMediationVungleAdapter",
+        "simulator": "5fbda6316f3be334384e66b3949de7ccb1806e311f9148ec440886447c80724b",
+        "device": "bb80fd8f7ed2b9b9cc2bef9d0e1682be512e0f8a5928e8238be08b032fcbb402"
+      },
+      "AppLovinMediationByteDanceAdapter": {
+        "version": "8.0.0.8.0",
+        "framework": "AppLovinMediationByteDanceAdapter",
+        "simulator": "6de2d4f58350d64f2316f9eeb33d2f4a08c6b89f15a7dc4f557b879e0f71f258",
+        "device": "96b8b60c6ec780c39790ccdf3cff4ef3af7de4e0096d54e982b072fc20e5971c"
+      },
+      "AppLovinMediationMintegralAdapter": {
+        "version": "8.1.3.0.0",
+        "framework": "AppLovinMediationMintegralAdapter",
+        "simulator": "b7b367f85188a776f4bd3b8fa881f5d65e4efd06061407bddcc444cae37355c1",
+        "device": "a0476674cd61bc192a0111ec0cb5ed18adf64318fa5ecf2789e257c5add455af"
+      },
+      "AppLovinMediationBidMachineAdapter": {
+        "version": "3.6.1.0.0",
+        "framework": "AppLovinMediationBidMachineAdapter",
+        "simulator": "6d55025ad164a4dded3f182f1a3f1a12be889700109ed581b3d5706d1247c99a",
+        "device": "4f3028e0974e326eea8fcddfe46525f3bd6ee7dc0565d334557b4d44025f35b5"
+      },
+      "AppLovinMediationMolocoAdapter": {
+        "version": "4.6.1.1",
+        "framework": "AppLovinMediationMolocoAdapter",
+        "simulator": "506951b16be7606eab32fab3b692db320ed3cd1a3021f7dbd3d842968f162a4e",
+        "device": "e30a9ae759fcbab1d763ce7be9c85fecb982f76a9a75ac91422b37be6d8fdc15"
+      },
+      "AppLovinMediationBigoAdsAdapter": {
+        "version": "5.1.2.0",
+        "framework": "AppLovinMediationBigoAdsAdapter",
+        "simulator": "4a93f4bc8ec1e52a6ee32beb03ebfb3104523a1b19d97e8f8edd1c3f5f0bc13d",
+        "device": "9e0c64d1108bb33e39a2487df4154c1bdac7abc0b571fb350cbb065359cfcd74"
+      }
+    },
+    "pins": {
+      "applovin-max-swift-package": "13.6.2",
+      "applovin-max-swift-package-fyber": "8040700.0.0",
+      "applovin-max-swift-package-inmobi": "11030000.0.0",
+      "applovin-max-swift-package-liftoff": "7070300.0.0",
+      "applovin-max-swift-package-meta": "6210100.0.0",
+      "applovin-max-swift-package-unityads": "4180100.0.0",
+      "bidmachine-spm": "3.6.1",
+      "dtexchangesdk-ios-spm": "8.4.7",
+      "fbaudiencenetwork": "6.21.1",
+      "inmobisdk-swift-package": "11.3.0",
+      "ios-mssdk-cocoapods": "5.0.1",
+      "mintegraladsdk-swift-package": "8.1.3",
+      "swift-package-manager-google-mobile-ads": "13.3.0",
+      "swift-package-manager-google-user-messaging-platform": "3.1.0",
+      "unity-ad-quality-swift-package": "9.10.0",
+      "unity-ads-swift-package": "4.18.1",
+      "vungleadssdk-swiftpackagemanager": "7.7.3"
+    },
+    "artifacts": {
+      "AppLovinMediationIronSourceAdapter": "0723f90bcc8a46cc3d897bd96765732f66b21a3fa05e16b4cd178ea6780042ac",
+      "AppLovinMediationMolocoAdapter": "75f9ac986127939a0f8342a46a01f20400edb80330c05c2a47b70759b53bc994",
+      "AppLovinMediationBigoAdsAdapter": "4bd9ae8ca9cc3acdb117666a3cfbdec57c5943f72da660b5d8969c3cc15b489d",
+      "AppLovinMediationByteDanceAdapter": "0e3d21709761ca67b2e001c9e27a6e2137b1df8e6de657d3557e6cbb58864d03",
+      "AppLovinMediationGoogleAdapter": "b7f1bef78cd5cae57e0460f6bb569585d98a89d743cfcbc43b88f10b8bbbccaa",
+      "AppLovinMediationChartboostAdapter": "7c2b8f83473373b49a962b706b67155cbb52cb5d4d8089caf52324392c2cbb9f",
+      "AppLovinMediationMintegralAdapter": "81353c63934888d57af4b7777efebebbb5f1a508c19e1f5c942e05538d2e16e6",
+      "TikTokBusinessSDK": "37a4b32d7ae7eaf9874222690107c73ce55a69f0d878fc186a8c73ce3b842110",
+      "PAGAdSDK": "b17d175d0c3b89fec8f1d499859189f79181fcf299aa78ad64435de39a7c4249",
+      "IronSource": "bbf6c7fa509a346ca126082a711ff30eeebfa0b557098d2b5c1e470f40626fe7",
+      "ChartboostSDK": "8a611fed3d3e76be3faf13ffcfda6703c90abcbf415d610a6270d515dc9ae271",
+      "AppLovinMediationBidMachineAdapter": "d6be261a96010f486008526a06dbd45c075c61f0250735335c4feb67f3295faf",
+      "AppLovinMediationGoogleAdManagerAdapter": "434925fd6c8930536f34248af0fd5ae6562d4d535f2d5e6fcdd65df7fc3cb654",
+      "BigoADS": "409659cd4db163ff0ea52e4fbbb5b667bb9f6830b2d63be71eb13f126d60280f",
+      "MolocoSDK": "224a0a4487b62158c19dc8493f8df406bdb4ff49ef88ab32ccb5c2365fccbdf4"
+    },
+    "pangle": {
+      "version": "8.0.0.8",
+      "original": "https://sf16-fe-tos-sg.i18n-pglstatp.com/obj/pangle-sdk-static-va/8.0.0.8/SDK.zip",
+      "originalSHA256": "d2e1a07e4c51ece62e37500811860bdd9052c6630bd09697a317d62b990e78a8",
+      "asset": "PAGAdSDK-8.0.0.8.xcframework.zip",
+      "sha256": "b17d175d0c3b89fec8f1d499859189f79181fcf299aa78ad64435de39a7c4249"
+    }
+  },
+  "Ironsource": {
+    "networks": {
+      "AppLovinSDK": "13.6.3",
+      "Google-Mobile-Ads-SDK": "13.5.0",
+      "IronSourceSDK": "9.4.1.0",
+      "Ads-Global": "8.1.0.8",
+      "BigoADS": "5.2.1",
+      "ChartboostSDK": "9.12.0",
+      "InMobiSDK": "11.3.0",
+      "MintegralAdSDK": "8.1.5",
+      "FBAudienceNetwork": "6.21.1",
+      "Fyber_Marketplace_SDK": "8.4.7",
+      "UnityAds": "4.18.1",
+      "VungleAds": "7.7.4",
+      "YandexMobileAds": "8.1.0",
+      "BidMachine": "3.7.1",
+      "OMSDK_Appodeal": "1.6.3",
+      "IronSourceAdQualitySDK": "9.5.1",
+      "GoogleUserMessagingPlatform": "3.1.0",
+      "AppMetricaCore": "6.3.0"
+    },
+    "adapters": {
+      "IronSourceAppLovinAdapter": {
+        "version": "5.7.0.0",
+        "framework": "ISAppLovinAdapter",
+        "simulator": "706fe7d40dec397ec64629e7891571439381b01dc9ac065e8c575d183c5aacd4",
+        "device": "4eb3f327f6d7dcb6b08833c004071163346637c2433159e4e62624f8b1a568d5"
+      },
+      "IronSourceChartboostAdapter": {
+        "version": "5.4.0.0",
+        "framework": "ISChartboostAdapter",
+        "simulator": "e96cfd5e799c37d6db2d91e15fc51d9b75e9fdd1eb9f3a55d32f5c923b62bb7b",
+        "device": "a170152d3cad299a857e33dc048482b6dc3a873c01ace82ba6aef2463cd8ecde"
+      },
+      "IronSourceFacebookAdapter": {
+        "version": "5.3.0.0",
+        "framework": "ISFacebookAdapter",
+        "simulator": "bea3d33ed82fd5b8d765137311d716d27b6f1d6b1b0ee81cd4dec776690465f9",
+        "device": "a8cf501088b5715ae7bbbf780292196f2e571307eb39d1333bb5fdd4ba85a112"
+      },
+      "IronSourceFyberAdapter": {
+        "version": "5.8.0.0",
+        "framework": "ISFyberAdapter",
+        "simulator": "feccd943340f0d5161793e4f5de1ec4141deffe43edb2521eb83a1f599b6589a",
+        "device": "49b4c7b512f32c8b94d3442db65032f81ab95ae67bab6fec2667c8d6700da63b"
+      },
+      "IronSourceAdMobAdapter": {
+        "version": "5.10.0.0",
+        "framework": "ISAdMobAdapter",
+        "simulator": "27ad66cc56684e29955c57e5be298553647ae248e602a553358e2d78fa538662",
+        "device": "d9c0d511961c458ecfd145cf3fbdefcc34773e156a4bc7cb9dec65d963ca42d2"
+      },
+      "IronSourceInMobiAdapter": {
+        "version": "5.7.0.0",
+        "framework": "ISInMobiAdapter",
+        "simulator": "bed52ec1e16747717b2467871052594ceeb8315a6fa22db1669e05efa85a8026",
+        "device": "bf00f3fc0a4b574f7c63d9b483ac22960261c31a3ec39cd6e2ba372e891c95d1"
+      },
+      "IronSourceMintegralAdapter": {
+        "version": "5.18.0.0",
+        "framework": "ISMintegralAdapter",
+        "simulator": "5657bc5bc539031ee1e26776b010108a30493e2f120bd8d5eabe2e684573cc6c",
+        "device": "df85f6904e484817ff0f7456c8162c4528d8f39eb728084ea503d13a9d8f1b63"
+      },
+      "IronSourcePangleAdapter": {
+        "version": "5.28.0.0",
+        "framework": "ISPangleAdapter",
+        "simulator": "e90aea470a1297d0716e51ffdf3a8130676a7d29ebd6bfd77ebf771e299b3c94",
+        "device": "3858f172255924a923a2127f85930ab133c9f914da682be8da718f520f8653da"
+      },
+      "IronSourceUnityAdsAdapter": {
+        "version": "5.8.0.0",
+        "framework": "ISUnityAdsAdapter",
+        "simulator": "a573f7f05a3756997ceb39add488ec57d46ec49ebf5212d38d8661f821fa226b",
+        "device": "19fabf0acfa495ccc0bf534afb377829ef0f3da1a32808c65d95f2bdda117b77"
+      },
+      "IronSourceVungleAdapter": {
+        "version": "5.10.0.0",
+        "framework": "ISVungleAdapter",
+        "simulator": "ed4d5b4ff3ecc74dbcd8897777b36b23783a98b9bcc1e5ad17c8479ea84d4d34",
+        "device": "1aee3786cb9223606b2201ff50b5e4fb591c44b4f4b637cb6986752ab9181b89"
+      },
+      "IronSourceBidMachineAdapter": {
+        "version": "5.7.0.0",
+        "framework": "ISBidMachineAdapter",
+        "simulator": "867e50d60db776d1462e14fed4b3291e5f8d2f76e36036016c4507551054e420",
+        "device": "17995631cc396ebc99c743e9b881fcb9ece1faef5e319e20965f1445fb7b2594"
+      },
+      "IronSourceBigoAdapter": {
+        "version": "5.9.0.0",
+        "framework": "ISBigoAdapter",
+        "simulator": "6aa5a8dea5078ac764aca5e1f4ba70750296d7ee58b1189dc4cc2cd1a079ea9e",
+        "device": "9b4e83e3e8ca481e80e623caa8792fb8d558b466d02eaf55988c0b6f94d29504"
+      },
+      "IronSourceYandexAdapter": {
+        "version": "5.9.0.0",
+        "framework": "ISYandexAdapter",
+        "simulator": "eea1b1ef060b220339c5d9d65c16c448ec430d0a0efc3e9f59290786587edc0f",
+        "device": "b6235206a0c38d4afba4260dff20aa939a0d5fbcc089a7da0d1d8fb6e4d6d028"
+      }
+    },
+    "pins": {
+      "applovin-max-swift-package": "13.6.3",
+      "appmetrica-sdk-ios": "6.3.0",
+      "bidmachine-spm": "3.7.1",
+      "bigoads-swift-package": "6.3.0",
+      "dtexchangesdk-ios-spm": "8.4.7",
+      "fbaudiencenetwork": "6.21.1",
+      "inmobisdk-swift-package": "11.3.0",
+      "ios-mssdk-cocoapods": "5.0.1",
+      "kscrash": "2.5.1",
+      "levelplay-admob-adapter-swift-package": "5.10.1",
+      "levelplay-applovin-adapter-swift-package": "5.7.1",
+      "levelplay-bidmachine-adapter-swift-package": "5.7.1",
+      "levelplay-bigo-adapter-swift-package": "5.14.0",
+      "levelplay-facebook-adapter-swift-package": "5.3.1",
+      "levelplay-fyber-adapter-swift-package": "5.8.1",
+      "levelplay-mintegral-adapter-swift-package": "5.18.1",
+      "levelplay-swift-package": "9.4.1",
+      "levelplay-unityads-adapter-swift-package": "5.8.1",
+      "levelplay-vungle-adapter-swift-package": "5.10.1",
+      "mintegraladsdk-swift-package": "8.1.5",
+      "omsdk-appodeal-ios-package": "1.6.3",
+      "swift-package-manager-google-mobile-ads": "13.5.0",
+      "swift-package-manager-google-user-messaging-platform": "3.1.0",
+      "unity-ad-quality-swift-package": "9.5.1",
+      "unity-ads-swift-package": "4.18.1",
+      "vungleadssdk-swiftpackagemanager": "7.7.4"
+    },
+    "artifacts": {
+      "ISChartboostAdapter": "3695885d7ba0527373c5b48f90516b883b508d2aaaf60ff3da6e7289d77bd014",
+      "ISPangleAdapter": "621815d7a37438ecf75024a25a45d243c904734f739fdba22dd8b06fb9fc769d",
+      "TikTokBusinessSDK": "37a4b32d7ae7eaf9874222690107c73ce55a69f0d878fc186a8c73ce3b842110",
+      "ChartboostSDK": "8a611fed3d3e76be3faf13ffcfda6703c90abcbf415d610a6270d515dc9ae271",
+      "ISInMobiAdapter": "87f5926ac5d2e4689b7fd185241401fa84db29d7090e1f004e62fabfe592ed78",
+      "ISYandexAdapter": "e55b7a9d6ef728a0ff8b4030027e136ae9aafadc59d9d5cf1d1de8ac74b0ecf1",
+      "PAGAdSDK": "d190dfdb539527a8740a28cdcb7d1e77c891e75900da6c6866d7822c31b67e48",
+      "YandexMobileAds": "7ab7663c6f80056d3c89699abe0a29915b51b037364af5e0b4ffa03f1c8bbfae"
+    },
+    "pangle": {
+      "version": "8.1.0.8",
+      "original": "https://sf16-fe-tos-sg.i18n-pglstatp.com/obj/pangle-sdk-static-va/8.1.0.8/SDK.zip",
+      "originalSHA256": "fd5f25b6a0e1dc022d0a5f343dd35790602a3cbf76076f3e65d8397cf0266b6d",
+      "asset": "PAGAdSDK-8.1.0.8.xcframework.zip",
+      "sha256": "d190dfdb539527a8740a28cdcb7d1e77c891e75900da6c6866d7822c31b67e48"
+    },
+    "spmOverrides": {
+      "IronSourceBigoAdapter": {
+        "version": "5.14.0",
+        "framework": "ISBigoAdapter",
+        "device": "557ca9a11e73014c89c3976cfec2ee1796bb8de462f7c84f1e18b25bedd2c837",
+        "simulator": "edcc31eaacc9b575faaf172c939801b709bd06b6460b02b387e74596be5184b0"
+      }
+    }
+  }
+}
