@@ -83,7 +83,7 @@ sim = run('xcrun', 'simctl', 'create', "MSSDK-SPM-#{Process.pid}",
 begin
   run('xcrun', 'simctl', 'bootstatus', sim, '-b')
   names.each do |name|
-    repo = File.expand_path("../../iOS-MSSDK-#{name}-SPM", __dir__)
+    repo = File.expand_path("../../iOS-MSSDK-#{name}", __dir__)
     puts run('python3', File.join(__dir__, 'release.py'), 'check', name)
     source = Dir[File.join(repo, 'Sources/*/AdapterLinks.c')].fetch(0)
     product = File.basename(File.dirname(source))

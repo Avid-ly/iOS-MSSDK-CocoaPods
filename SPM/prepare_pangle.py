@@ -55,7 +55,7 @@ def repack(archive, output):
 
 
 def prepare(name, spec, archive_dir):
-    repo = HERE.parent.parent / f"iOS-MSSDK-{name}-SPM"
+    repo = HERE.parent.parent / f"iOS-MSSDK-{name}"
     if not repo.is_dir():
         raise SystemExit(f"Clone {repo.name} next to {HERE.parent.name} first")
     dest = repo / "LocalArtifacts" / spec["asset"]

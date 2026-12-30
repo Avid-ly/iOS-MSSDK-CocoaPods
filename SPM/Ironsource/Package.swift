@@ -10,7 +10,7 @@ let pangle = FileManager.default.fileExists(
 ) ? Target.binaryTarget(name: "PAGAdSDK", path: panglePath)
   : Target.binaryTarget(
         name: "PAGAdSDK",
-        url: "https://github.com/Avid-ly/iOS-MSSDK-Ironsource-SPM/releases/download/5.0.1/PAGAdSDK-8.1.0.8.xcframework.zip",
+        url: "https://github.com/Avid-ly/iOS-MSSDK-Ironsource/releases/download/5.0.1/PAGAdSDK-8.1.0.8.xcframework.zip",
         checksum: "d190dfdb539527a8740a28cdcb7d1e77c891e75900da6c6866d7822c31b67e48"
     )
 

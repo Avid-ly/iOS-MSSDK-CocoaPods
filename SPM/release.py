@@ -25,7 +25,7 @@ def require(ok, message):
 
 
 def files_for(name, product):
-    paths = ["Package.swift", "README.md", f"Sources/{product}/AdapterLinks.c",
+    paths = ["Package.swift", f"{product}.podspec", "README.md", f"Sources/{product}/AdapterLinks.c",
              f"Sources/{product}/include/{product}.h"]
     if name in ("Max", "Ironsource"):
         paths.append("Pangle-LICENSE.txt")
@@ -103,8 +103,9 @@ def validate(repo, product, count, baseline):
                     f"Prepare {repo.name} with prepare_pangle.py before verification")
             checksum = digest(repo / target["path"])
             manifest = (repo / "Package.swift").read_text()
-            require(f"releases/download/5.0.1/{info['asset']}" in manifest and
-                    info["sha256"] in manifest, "Pangle release mismatch")
+            url = f"https://github.com/Avid-ly/{repo.name}/releases/download/5.0.1/{info['asset']}"
+            require(f'"{url}"' in manifest and info["sha256"] in manifest,
+                    f"{repo.name}: Pangle release mismatch")
         require(checksum == baseline["artifacts"][key], f"{key} checksum differs from QA")
     source = (repo / "Sources" / product / "AdapterLinks.c").read_text()
     refs = re.findall(r"^RETAIN_CLASS\((\w+)\);$", source, re.M)
@@ -116,7 +117,7 @@ def validate(repo, product, count, baseline):
 
 def process(name, action, tag):
     product, count = PACKAGES[name]
-    slug = f"iOS-MSSDK-{name}-SPM"
+    slug = f"iOS-MSSDK-{name}"
     repo = HERE.parent.parent / slug
     require(repo.is_dir() and not repo.is_symlink() and (repo / ".git").exists(),
             f"Clone {slug} next to {HERE.parent.name} first")
